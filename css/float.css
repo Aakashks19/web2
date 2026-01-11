@@ -1,0 +1,22 @@
+h1{
+    background-color: red;
+    text-align: center;
+    color: white;
+}
+img{
+    width: 40vw;
+    height: 40vw;
+    padding: 12px;
+    float:right;
+   
+}
+
+section{
+   display: flow-root;
+   border: 2px solid red;
+} 
+
+p{
+    padding-left: 15px;
+    padding-right: 15px;
+}

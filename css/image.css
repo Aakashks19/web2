@@ -1,0 +1,96 @@
+body {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ffffff;
+            font-family:Arial, sans-serif;
+        }
+
+        .image-container {
+            margin: 10px;
+            text-align: center;
+            font-family:cursive;
+        }
+
+        img {
+            width: 200px;
+            height: auto;
+            border-radius: 30px 30px 100px 100px;
+           
+        }
+      img:hover{
+        width: 310px;
+        transition: 1.0s;
+      }
+      @keyframes rotate{
+        0% { transform: rotate(0deg);}
+        100% { transform: rotate(360deg);}
+      }
+    .grayscale {
+        filter: grayscale(100%); 
+        animation: rotate 2s infinite linear;
+        }
+        @keyframes scale-up {
+            0% { transform: scaleX(1);
+                transform: scaleY(1);
+            }
+            100% { transform: scaleX(1.8);
+                    transform: scaleY(1.5);}
+        }
+        .sepia {
+            filter: sepia(100%);
+            animation: scale-up 2s infinite alternate;
+        }
+        @keyframes move-right {
+            0% { transform: translateX(0px);}
+            50%   { transform: translateX(500px);}
+            100%   { transform: translateX(100px);}    
+        }
+        .blur {
+            filter: blur(4px);
+            animation: move-right 10s infinite linear;
+        }
+        @keyframes fade-in {
+            0% { opacity: 0;}
+            100% { opacity: 1;}
+        }
+        .brightness {
+            filter: brightness(50%);
+            animation: fade-in 5s infinite alternate;
+        }
+        @keyframes image-change {
+            0% { background-image: url(../images/Chennai_Central.jpg);width:  200px; }
+            50% { background-image: url(../images/mayiladuthurai.jpg);width:  200px; }
+            100% { background-image: url(../images/hq720.jpg); width:  200px;}
+        }
+        .image {
+            
+            animation: image-change 8s infinite linear;
+            background-image: url(../images/1526752779_Cuddalore-TN.jpg);width: 200px;
+            height: 150px;
+            width: 200px;
+            border-radius: 100px 100px 350px 350px;
+        }
+
+        .opacity {
+            filter: opacity(20%);
+            
+        }
+        
+        .hue-rotate {
+            filter: hue-rotate(180deg);
+            
+        }
+       
+        .clip{
+     font-weight: 700;
+     font-size: 6rem;
+   text-align: center;
+   background-image: url(../images/oranda.png);
+   background-size: 100%;
+   background-position: center;
+   -webkit-background-clip: text;  
+   color: rgba(19, 17, 17, 0.1); 
+}

@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin-right: 0;
+}
+body{
+    background-color: red;
+    color: white;
+}
+
+#cockatiel{
+    background-image: url(../images/cockatiel.jpg);
+    height:500px; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#h12{
+    background-color: rgba(0, 181, 253, 0.274);
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    text-shadow: -0px -0px 10px black;
+}
+
+#Guppies{
+    background-image: url(../images/f3.jpg);
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+#h13{
+    background-color: rgba(0,0,0,0.5);
+    text-align: center;
+    font-size: 40px;
+    text-shadow: -0px -0px 10px white;
+}
+
+#para{
+    background-color: rgba(0,0,0,0.5);
+    font-size: 16px;
+}
+
+#cock{
+    background-color: rgba(0, 181, 253, 0.274);
+    font-size: 16px;
+    font-style: oblique;
+    color: black;
+}

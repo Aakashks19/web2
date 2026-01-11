@@ -1,0 +1,25 @@
+body{
+		height: 100vh;
+		width: 100vw;
+}
+#jpg{
+    
+    width: 30vw;
+    height: 30vw;
+    padding: 12px;
+    float:left;
+}
+#para{
+    padding-left: 25px;
+    padding-right: 15px;
+    font-size: 30px;
+    color: rgb(0, 163, 163);
+}
+section{
+   display: flow-root;  
+} 
+#key{
+    height: 10vh;
+    border: 1px solid aqua;
+    margin: 8px;
+}

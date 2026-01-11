@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+		height: 100vh;
+		width: 100vw;
+        
+	}
+#logo{
+    background-color: black;
+    height: 5vh;
+    display: flex;
+    color: white;
+    padding: 10px;
+}
+#image:hover{
+    border: 1px solid white;
+}
+div{
+    
+    padding-left: 2vh;
+    font-size: 15px;
+}
+#add:hover{
+    border: 1px solid white;
+    height: 35px;
+}
+input{
+    width: 60vh;
+    height: 5vh;
+    padding: 5px;
+}
+#menu{
+    background-color: rgb(34, 34, 48);
+    color: white;
+    height: 4vh;
+    padding-top: 1vh;
+    text-align: left;
+}    
+#all li{
+    display: inline;
+    padding:5px;
+    font-size: 14px;
+    
+}
+#all li:hover{
+    border: 1px solid white;
+
+}
+#en{
+    padding: 10px;
+}
+#en:hover{
+    border: 1px solid white;
+}
+#hello:hover{
+    border: 1px solid white;
+    height: 35px;
+}
+#ret:hover{
+    border: 1px solid white;
+    height: 35px;
+}
+#jpg{
+    
+    width: 30vw;
+    height: 30vw;
+    padding: 12px;
+    float:left;
+   
+}
+
+section{
+   display: flow-root;
+} 
+
+#para{
+    padding-left: 25px;
+    padding-right: 15px;
+    font-size: 30px;
+    color: rgb(0, 163, 163);
+}
+#box{
+    width: 450px;
+    display: flex;
+    
+}
+#box div:nth-of-type(1) {
+    flex-grow: 5;
+    flex-basis: 10%;
+    margin: 1vh;
+    padding: 2vh;
+    border: 1px solid black;
+}
+#box div:nth-of-type(2) {
+    flex-grow: 5;
+    flex-basis: 10%;
+    flex-shrink: 4;
+    margin: 1vh;
+    padding: 2vh;
+    border: 1px solid black;
+}
+#box div:nth-of-type(3) {
+    flex-grow: 5;
+    flex-basis: 10%;
+    margin: 1vh;
+    padding: 2vh;
+    border: 1px solid black;
+}
+#key{
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+#lis{
+    margin-left: 8px;
+}
+#list{
+    padding: 4px;
+}

@@ -1,0 +1,263 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+		height: 100%;
+		width: 100%;
+        
+	}
+#logo{
+    background-color: black;
+    height: 7vh;
+    display: flex;
+    color: white;
+    padding: 10px;
+}
+#car{
+    padding-top: 15px;
+}
+#card{
+    height: 8vh;
+    width: 4vw;
+    padding-left: 70px;
+}
+#image:hover{
+    border: 1px solid white;
+}
+#add{
+    padding-left: 3vh;
+    font-size: 15px;
+    padding-right: 3vh;
+}
+#add:hover{
+    border: 1px solid white;
+    height: 35px;
+}
+input{
+    width: 60vh;
+    height: 5vh;
+    padding: 5px;
+}
+#menu{
+    background-color: rgb(34, 34, 48);
+    margin-top: 1px;
+    color: white;
+    height: 4vh;
+    padding-top: 1vh;
+    text-align: left;
+}    
+#all li{
+    display: inline;
+    padding:5px;
+    font-size: 14px;
+    
+}
+#all li:hover{
+    border: 1px solid white;
+
+}
+#en{
+    padding: 10px;
+}
+#en:hover{
+    border: 1px solid white;
+}
+#hello{
+    padding-left: 3vh;
+    padding-right: 3vh;
+    font-size: 15px;
+}
+#hello:hover{
+    border: 1px solid white;
+    height: 35px;
+}
+#ret{
+    padding-left: 3vh;
+    padding-right: 3vh;
+    font-size: 15px;
+}
+#ret:hover{
+    border: 1px solid white;
+    height: 35px;
+}
+.para{
+    display: flex;
+    font-size: 30px;
+    color: rgb(0, 163, 163);
+}
+
+.images{
+    display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr  ;
+      grid-template-rows: 100px 100px 200px;
+      grid-template-columns: 100px 100px 200px;
+      grid-template-areas:  "a d d e e"
+                            "b d d e e"
+                            "c d d e e";
+      grid-gap: 2px 2px;
+      height: 60vh;
+}
+.item {
+      padding: 2px;
+      
+}
+.jpg {
+         grid-area:a;
+}
+.img{   
+       grid-area:b;  
+}
+.key {
+      grid-area:c;    
+}
+.keyb {
+ 
+      grid-area:d; 
+}
+.para{
+    grid-area: e;
+}
+#keyboard{
+    width: 30px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 10px;
+    
+}
+#keyboard div:nth-of-type(1) {
+    flex-grow: 5;
+    flex-basis: 5%;
+    box-shadow: 0 0 10px black;
+    margin: 1vh;
+    padding: 1vh;
+}
+#keyboard div:nth-of-type(2) {
+    flex-grow: 5;
+    flex-basis: 5%;
+    flex-shrink: 4;
+    box-shadow: 0 0 10px black;
+    margin: 1vh;
+    padding: 1vh;
+}
+#keyboard div:nth-of-type(3) {
+    flex-grow: 5;
+    flex-basis: 5%;
+    box-shadow: 0 0 10px black;
+    margin: 1vh;
+    padding: 1vh;
+}
+#keyboard div:nth-of-type(4) {
+    flex-grow: 5;
+    flex-basis: 5%;
+    box-shadow: 0 0 10px black;
+    margin: 1vh;
+    padding: 1vh;
+}
+#keyboard div:nth-of-type(5) {
+    flex-grow: 5;
+    flex-basis: 5%;
+    box-shadow: 0 0 10px black;
+    margin: 1vh;
+    padding: 1vh;
+}
+
+#one{
+    color: rgb(0, 94, 255)
+}
+#one:hover{
+    color: rgb(1, 26, 117);
+}
+#two{
+    color: rgb(0, 94, 255)
+}
+#two:hover{
+    color: rgb(1, 26, 117);
+}
+#three{
+    color: rgb(0, 94, 255)
+}
+#three:hover{
+    color: rgb(1, 26, 117);
+}
+#four{
+    color: rgb(0, 94, 255)
+}
+#four:hover{
+    color: rgb(1, 26, 117);
+}
+#five{
+    color: rgb(0, 94, 255)
+}
+#five:hover{
+    color: rgb(1, 26, 117);
+}
+.circle{
+    display: flex;
+    background-color: black;
+    padding: 10px;
+}
+#cir{
+    border-radius: 50%;
+    height: 200px;
+    margin: 13px;
+    box-shadow: -5px -5px 30px white;
+}
+#bar{
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+#sonylogo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+table{
+    padding: 5px;
+    margin: 5px;
+}
+th{
+    padding: 10px;
+    text-align: left;
+    padding-left: 30px;
+}
+td{
+    padding-left: 80px;
+}
+#last{
+    display: flex;
+    background-color: rgb(64, 37, 89);
+    color: white;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+}
+#ama{
+    margin: 10px;
+}
+#language{
+    margin: 10px;
+}
+#ind{
+    border: 1px solid white;
+    width: 100px;
+    height: 20px;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin: 10px;
+}
+#lang{
+    height: 32px;
+}
+#con{
+    padding: 25px;
+    text-align: center;
+    background-color: black;
+    color: white;
+    height: 50px;
+}
+#con b{
+    padding: 10px;
+}

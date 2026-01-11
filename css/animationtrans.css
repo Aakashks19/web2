@@ -1,0 +1,59 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 100vh;
+    background-color: aqua;
+}
+h1{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.container{
+    margin: 20px;
+    display: inline-block;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: darkcyan;
+    margin-bottom: 10px;
+    display: inline-block;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    font-weight: bold;
+}
+.translate{
+    transform: translate(70px,20px);
+}
+.translateX{
+    transform: translateX(100px);
+}
+.translateY{
+    transform: translateY(50px);
+}
+.rotate{
+    transform: rotate(40deg);
+}
+.scale{
+    transform: scale(2.5);
+}
+.scaleX{
+    transform: scaleX(2);
+}
+.scaleY{
+    transform: scaleY(2);
+}
+.skew{
+    transform: skew(40deg,30deg);
+}
+.skewX{
+    transform: skewX(50deg);
+}
+.skewY{
+    transform: skewY(50deg);
+}

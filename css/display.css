@@ -1,0 +1,48 @@
+#logo{
+    border-radius: 50%;
+    
+}
+ul{
+    margin: 0;
+    padding: 0.9rem;
+    background-color: aqua;
+    text-align: right;
+}
+
+li{
+    display: inline;
+    margin: 0.5rem;
+}
+
+li a{
+    text-decoration: solid;
+    color: red;
+}
+
+li a:hover,li a:focus{
+    color: blue;
+}
+#images{
+    margin: 40px;
+}
+
+#one{
+    margin: 90px;
+}
+#two{
+    margin: 30px;
+}
+#three{
+    margin: 44px;
+}
+.green{
+    margin: 85px;
+    background-color: green; color: white;
+    padding: 2px;
+}
+.red{
+    margin: 70px;
+    background-color: red; color: white;
+    padding: 2px;
+    width: 70px;
+}

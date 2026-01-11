@@ -1,0 +1,12 @@
+
+
+body{
+    background-color: black;
+    color: white;
+}
+
+div{
+    background-color: yellow;
+    width: 200px;
+    height: 200px;
+}

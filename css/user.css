@@ -1,0 +1,19 @@
+body{
+    background-color: aquamarine;
+    box-shadow: 0px 0px 10px white;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 500px;
+    justify-content: center;
+    align-items: center ;
+    margin-left: 200px;
+    margin-top: 200px;
+    border: 1px solid red;
+    background-image: url(../images/bg2.jpg);
+}
+
+#id{
+    text-shadow: 0px 0px 5px red;
+    color: black;
+}
